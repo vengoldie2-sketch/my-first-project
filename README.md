@@ -1,2 +1,2 @@
 # my-first-project
-test
+testing my first idea with claude
